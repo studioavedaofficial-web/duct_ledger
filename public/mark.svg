@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#142824"/><g stroke="#c6ec5c" fill="none" stroke-width="2.5" stroke-linejoin="round"><path d="m7 12 10-5 15 7-10 5zM7 12v12l15 8V19m0 13 10-6V14M13 9l15 8v12M7 18l15 8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>DuctLedger</title>
+  <rect width="40" height="40" rx="6" fill="#141414"/>
+  <path fill="#f5f5f5" d="M5 4h17c8 0 14 6.4 14 14.5 0 5.1-2.6 9.7-6.6 12.5H12V20.5h3.5v5h6.1a7.3 7.3 0 0 0 0-14.6H5Z"/>
+  <path fill="#05e901" d="M5 12.5h10.5v6.3h-5.3v13.7h20.6L28 37H5Z"/>
+</svg>
