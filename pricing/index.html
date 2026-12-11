@@ -25,6 +25,20 @@
 </tbody></table>
 <h2>How the 7-day free trial works</h2>
 <p>All plans include a 7-day free trial. Paddle collects payment details at checkout and shows the currency, applicable taxes and total before you confirm. Cancel before the trial ends to avoid the first charge. Otherwise your subscription renews at the selected interval until you cancel.</p>
+<form id="subscription">
+  <label for="price">Choose your plan and billing interval</label>
+  <select id="price" name="price">
+      <option value="pri_01m9g3xd5mhensb0x46fhz8r1p">Starter — monthly</option>
+      <option value="pri_01m9g3zvjr6dzznmktazrrzdyh">Starter — annual</option>
+      <option value="pri_01m9g41kq1we0j2y9j7pfj95qt">Pro — monthly</option>
+      <option value="pri_01m9g44a2gxkcp6w3v0whs4h71">Pro — annual</option>
+      <option value="pri_01m9g46rgg2n0tb3ge1vdc9frz">Advanced — monthly</option>
+      <option value="pri_01m9g49dz3a5e9z25m3yvbf0r1">Advanced — annual</option>
+  </select>
+  <button type="submit" disabled>Start 7-day free trial</button>
+  <p id="checkout-status" role="status">Online checkout is currently unavailable.</p>
+</form>
+<script type="module" src="/src/checkout.js"></script>
 <p><a href="/workspace/?sample=1">Explore a sample estimate</a></p>
   </main>
   <footer><nav aria-label="Pricing and policies">

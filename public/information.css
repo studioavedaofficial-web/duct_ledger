@@ -30,3 +30,8 @@ nav { display: flex; flex-wrap: wrap; gap: .6em 1.4em; }
 @media (max-width: 500px) {
   table { font-size: .78rem; }
 }
+#subscription { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0; }
+#subscription label, #checkout-status { flex-basis: 100%; margin: 0; }
+#subscription select, #subscription button { padding: .6rem .9rem; border-radius: .4rem; font: inherit; }
+#subscription button { border: 0; background: #9deb97; color: #141615; cursor: pointer; }
+#subscription button:disabled { background: #474e48; color: white; cursor: default; }
