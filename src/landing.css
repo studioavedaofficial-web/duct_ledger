@@ -650,3 +650,10 @@ footer > a:last-child {
 }
 .account-links {display:flex;align-items:center;gap:14px;font-size:13px;font-weight:600}
 .account-links .signup-link {padding:8px 14px;border-radius:4px;background:var(--lime);color:#081308}
+
+footer .policy-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+}
