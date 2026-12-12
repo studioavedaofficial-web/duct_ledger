@@ -30,7 +30,7 @@
     <main class="plans">
       <div class="intro-plans">
         <h1>Plans and <span>pricing</span></h1>
-        <p>Try DuctLedger free for 7 days. Choose a plan for your HVAC estimates.</p>
+        <p>Every plan includes all features. Choose how many projects you need.</p>
         <div class="billing">
           <button id="monthly" type="button" aria-pressed="true">Monthly</button>
           <button id="annual" type="button" aria-pressed="false">Annually <small>Save 2 months</small></button>
@@ -50,41 +50,47 @@
           <canvas width="240" height="180" aria-hidden="true"></canvas>
           <h2>Starter</h2>
           <p class="price"><strong>$10</strong> <span>USD / month</span></p>
-          <p class="description">For measuring duct runs and counting fittings on PDF drawings.</p>
+          <p class="project-limit">Up to <strong>20 projects</strong></p>
           <button type="button" disabled aria-label="Start Starter 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
-          <h3>Drawing takeoff</h3>
+          <h3>All features included</h3>
           <ul>
-            <li>Multi-page PDF drawings</li>
-            <li>Scale calibration by sheet</li>
-            <li>Rectangular and round duct runs</li>
-            <li>Fitting counts and vertical rises</li>
+            <li>PDF takeoff and duct measurements</li>
+            <li>Fitting counts and presets</li>
+            <li>Rate imports and BOQ pricing</li>
+            <li>Material waste and labour costs</li>
+            <li>Revision overlays and comparisons</li>
+            <li>Cost changes by sheet</li>
           </ul>
         </article>
         <article data-monthly="pri_01m9g41kq1we0j2y9j7pfj95qt" data-annual="pri_01m9g44a2gxkcp6w3v0whs4h71" data-usd="40" data-gbp="28" data-eur="36" data-aud="60">
           <canvas width="240" height="180" aria-hidden="true"></canvas>
           <h2>Pro</h2>
           <p class="price"><strong>$40</strong> <span>USD / month</span></p>
-          <p class="description">For estimators turning measured quantities into priced tenders.</p>
+          <p class="project-limit">Up to <strong>100 projects</strong></p>
           <button type="button" disabled aria-label="Start Pro 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
-          <h3>Rates and quantities</h3>
+          <h3>All features included</h3>
           <ul>
-            <li>CSV and Excel rate imports</li>
-            <li>Reusable fitting presets</li>
+            <li>PDF takeoff and duct measurements</li>
+            <li>Fitting counts and presets</li>
+            <li>Rate imports and BOQ pricing</li>
             <li>Material waste and labour costs</li>
-            <li>Bills of quantities by BOQ code</li>
+            <li>Revision overlays and comparisons</li>
+            <li>Cost changes by sheet</li>
           </ul>
         </article>
         <article data-monthly="pri_01m9g46rgg2n0tb3ge1vdc9frz" data-annual="pri_01m9g49dz3a5e9z25m3yvbf0r1" data-usd="120" data-gbp="84" data-eur="108" data-aud="180">
           <canvas width="240" height="180" aria-hidden="true"></canvas>
           <h2>Advanced</h2>
           <p class="price"><strong>$120</strong> <span>USD / month</span></p>
-          <p class="description">For contractors reviewing design changes and pricing variations.</p>
+          <p class="project-limit">Up to <strong>500 projects</strong></p>
           <button type="button" disabled aria-label="Start Advanced 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
-          <h3>Revision review</h3>
+          <h3>All features included</h3>
           <ul>
-            <li>Approved baseline snapshots</li>
-            <li>Side-by-side drawing comparisons</li>
-            <li>Adjustable revision overlays</li>
+            <li>PDF takeoff and duct measurements</li>
+            <li>Fitting counts and presets</li>
+            <li>Rate imports and BOQ pricing</li>
+            <li>Material waste and labour costs</li>
+            <li>Revision overlays and comparisons</li>
             <li>Cost changes by sheet</li>
           </ul>
         </article>
@@ -97,16 +103,30 @@
         <table>
           <thead><tr><th scope="col">Plan</th><th scope="col">Starter</th><th scope="col">Pro</th><th scope="col">Advanced</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Best for</th><td>Takeoffs</td><td>Tenders</td><td>Variations</td></tr>
-            <tr><th scope="row">Typical task</th><td>Trace duct runs</td><td>Apply unit rates</td><td>Compare revisions</td></tr>
-            <tr><th scope="row">Result</th><td>Measured quantities</td><td>Priced BOQ</td><td>Cost difference</td></tr>
+            <tr class="limits"><th scope="row">Project limit</th><td>20</td><td>100</td><td>500</td></tr>
             <tr><th scope="row">Free trial</th><td>7 days</td><td>7 days</td><td>7 days</td></tr>
             <tr id="rates"><th scope="row">Monthly (USD)</th><td>$10</td><td>$40</td><td>$120</td></tr>
+            <tr class="category"><th colspan="4">Drawing takeoff</th></tr>
+            <tr><th scope="row">Multi-page PDF drawings</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Scale calibration by sheet</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Rectangular and round duct runs</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Fitting counts and vertical rises</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr class="category"><th colspan="4">Rates and quantities</th></tr>
+            <tr><th scope="row">CSV and Excel rate imports</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Reusable fitting presets</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Material waste and labour costs</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Bills of quantities by BOQ code</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr class="category"><th colspan="4">Revision review</th></tr>
+            <tr><th scope="row">Approved baseline snapshots</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Side-by-side drawing comparisons</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Adjustable revision overlays</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
+            <tr><th scope="row">Cost changes by sheet</th><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td><td><span aria-label="Included" role="img">✓</span></td></tr>
           </tbody>
         </table>
       </section>
       <section class="faq">
         <h2>Frequently asked questions</h2>
+        <details><summary>What changes between plans?</summary><p>Starter covers up to 20 projects, Pro up to 100 and Advanced up to 500. All three include the same takeoff, pricing and revision tools. The same project limits apply to monthly and annual billing.</p></details>
         <details><summary>When will I be charged?</summary><p>Enter payment details to start your 7-day trial. If you continue, Paddle charges the full monthly or annual amount when the trial ends. Your plan renews at that interval until you cancel.</p></details>
         <details><summary>How does annual billing work?</summary><p>You pay once for 12 months at the cost of 10 monthly payments. The annual price shown is the full year’s subscription.</p></details>
         <details><summary>Can I try a drawing before signing up?</summary><p>Open the <a href="/workspace/?sample=1">sample tender</a> to explore a drawing, its measurements and priced quantities.</p></details>

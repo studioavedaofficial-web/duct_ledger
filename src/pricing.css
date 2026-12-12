@@ -43,7 +43,8 @@
 .cards h2 { letter-spacing: -.04em; font-size: 24px; }
 .price { margin: 20px 0 12px; font-size: 13px; color: var(--muted); }
 .price strong { font-size: clamp(34px, 3.3vw, 50px); letter-spacing: -.055em; line-height: 1.1; color: white; font-weight: 600; }
-.description { font-size: 14px; min-height: 4.8em; color: var(--muted); }
+.project-limit { font-size: 18px; margin: 18px 0 6px; }
+.project-limit strong { color: var(--lime); }
 .cards button {
   width: 100%;
   background: var(--lime);
@@ -86,7 +87,6 @@
   .cards { grid-template-columns: 1fr; }
   .cards article { width: min(100%, 520px); margin: auto; }
   .market { text-align: center; margin: 22px auto; }
-  .description { min-height: auto; }
   .plans { padding-top: 110px; }
   .plans .sample { display: block; }
   .sample img { display: block; width: 100%; }
@@ -94,4 +94,14 @@
   .plans th, .plans td { padding: 12px 3px; overflow-wrap: anywhere; }
   .billing button { padding: 10px; font-size: 13px; }
   .plans section { margin-top: 60px; }
+}
+
+#compare thead th:first-child { width: 40%; }
+#compare tbody th { font-weight: 400; }
+#compare .limits td, #compare [role="img"] { color: var(--lime); font-size: 1.25em; font-weight: 650; }
+#compare .category th { background: #253629; font-weight: 650; }
+@media (max-width: 600px) {
+  #compare table { font-size: 12px; }
+  #compare thead th:first-child { width: 34%; }
+  #compare thead th { font-size: clamp(10px, 2.7vw, 12px); padding-inline: 0; }
 }
