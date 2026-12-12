@@ -1,0 +1,97 @@
+.plans {
+  width: min(1140px, 92%);
+  margin: auto;
+  padding: 142px 0 80px;
+  text-align: center;
+  --line: #373b38;
+  --muted: #b9c0bb;
+}
+.nav nav [aria-current] { color: var(--lime); }
+.plans h1 { font-size: clamp(38px, 5vw, 68px); letter-spacing: -.065em; }
+.intro-plans p { margin: 20px auto 26px; color: var(--muted); }
+.plans button, .plans select { font: inherit; color: inherit; cursor: pointer; }
+.billing {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: #202320;
+}
+.billing button {
+  border-radius: 24px;
+  padding: 10px 18px;
+  border: none;
+  background: transparent;
+  font-weight: 600;
+  font-size: 14px;
+}
+.billing button[aria-pressed=true] { background: var(--lime); color: #091208; }
+.billing small { margin-left: 6px; color: var(--lime); }
+.billing [aria-pressed=true] small { color: inherit; }
+.market { text-align: right; margin: 14px 0; color: var(--muted); font-size: 13px; }
+.market select { background: #141615; border: none; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
+.cards article {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #1b1e1c;
+  padding: clamp(20px, 2vw, 32px);
+  position: relative;
+}
+.cards article:nth-child(2) { border-color: #3acd38; background: linear-gradient(#1b2b1d, #1b1e1c 60%); }
+.cards canvas { position: absolute; top: 18px; right: 14px; width: min(27%, 100px); }
+.cards h2 { letter-spacing: -.04em; font-size: 24px; }
+.price { margin: 20px 0 12px; font-size: 13px; color: var(--muted); }
+.price strong { font-size: clamp(34px, 3.3vw, 50px); letter-spacing: -.055em; line-height: 1.1; color: white; font-weight: 600; }
+.description { font-size: 14px; min-height: 4.8em; color: var(--muted); }
+.cards button {
+  width: 100%;
+  background: var(--lime);
+  border: none;
+  border-radius: 6px;
+  color: #081308;
+  font-weight: 650;
+  font-size: 14px;
+  padding: 14px;
+  margin-top: 14px;
+}
+.cards button span { margin-left: 6px; }
+.cards button:hover { filter: brightness(1.12); }
+.cards button:disabled { opacity: .55; cursor: wait; }
+.cards h3 { margin-top: 26px; border-top: 1px solid var(--line); padding-top: 22px; font-size: 15px; }
+.cards ul { padding: 0; margin: 16px 0 4px; list-style: none; font-size: 14px; color: #d3d9d4; }
+.cards li { display: flex; gap: 10px; margin-top: 10px; }
+.cards li::before { content: "✓"; color: var(--lime); }
+.note, #checkout-status { font-size: 13px; margin-top: 24px; color: var(--muted); }
+#checkout-status:empty { display: none; }
+.compare-link { display: inline-block; padding: 10px 18px; border: 1px solid #798079; border-radius: 6px; margin-top: 20px; font-size: 14px; }
+.plans section { margin: 90px auto 0; }
+.plans section h2 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -.05em; margin-bottom: 26px; line-height: 1.2; }
+.plans table { width: 100%; table-layout: fixed; font-size: 15px; border-collapse: collapse; }
+.plans th, .plans td { padding: 16px 10px; text-align: center; border-bottom: 1px solid var(--line); }
+.plans th:first-child { text-align: left; }
+.plans tr:nth-child(even) { background: #1b201c; }
+.plans thead, .faq a, .compare-link:hover { color: var(--lime); }
+.faq { max-width: 800px; }
+.faq details { border-bottom: 1px solid var(--line); text-align: left; padding: 20px 0; }
+.faq summary { display: flex; justify-content: space-between; cursor: pointer; font-weight: 600; gap: 16px; }
+.faq summary::after { content: "+"; color: var(--lime); }
+.faq details[open] summary::after { content: "−"; }
+.faq p { margin-top: 12px; color: var(--muted); }
+.plans .sample { display: flex; align-items: center; text-align: left; padding: 5% 5% 0; gap: 5%; background: #1d2a1e; border-radius: 16px; overflow: hidden; }
+.sample div { padding-bottom: 5%; }
+.sample img { width: 52%; align-self: flex-end; border-radius: 8px 8px 0 0; }
+.sample a { margin-top: 20px; }
+@media(max-width: 930px) {
+  .cards { grid-template-columns: 1fr; }
+  .cards article { width: min(100%, 520px); margin: auto; }
+  .market { text-align: center; margin: 22px auto; }
+  .description { min-height: auto; }
+  .plans { padding-top: 110px; }
+  .plans .sample { display: block; }
+  .sample img { display: block; width: 100%; }
+  .plans table { font-size: clamp(10px, 2.8vw, 14px); }
+  .plans th, .plans td { padding: 12px 3px; overflow-wrap: anywhere; }
+  .billing button { padding: 10px; font-size: 13px; }
+  .plans section { margin-top: 60px; }
+}

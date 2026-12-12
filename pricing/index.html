@@ -1,51 +1,136 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Pricing | DuctLedger</title>
-  <link rel="icon" href="/mark.svg">
-  <link rel="stylesheet" href="/information.css">
-</head>
-<body>
-  <header><a class="brand" href="/"><img src="/mark.svg" alt="">DuctLedger</a></header>
-  <main>
-    <h1>Pricing</h1>
-    <p>Measure ductwork from PDF drawings, apply contractor rates and review the cost of drawing revisions. Choose monthly or annual billing for your DuctLedger subscription.</p>
-<h2>Subscription prices</h2>
-<p>Each cell shows the monthly price followed by the full annual price. Annual subscriptions are billed once a year.</p>
-<table>
-<caption>Monthly / annual subscription</caption>
-<thead><tr><th scope="col">Market</th><th scope="col">Starter</th><th scope="col">Pro</th><th scope="col">Advanced</th></tr></thead>
-<tbody>
-<tr><th scope="row">Base (USD)</th><td>$10 / $100</td><td>$40 / $400</td><td>$120 / $1,200</td></tr>
-<tr><th scope="row">UK (GBP)</th><td>£7 / £70</td><td>£28 / £280</td><td>£84 / £840</td></tr>
-<tr><th scope="row">Ireland (EUR)</th><td>€9 / €90</td><td>€36 / €360</td><td>€108 / €1,080</td></tr>
-<tr><th scope="row">Australia (AUD)</th><td>A$15 / A$150</td><td>A$60 / A$600</td><td>A$180 / A$1,800</td></tr>
-</tbody></table>
-<h2>How the 7-day free trial works</h2>
-<p>All plans include a 7-day free trial. Paddle collects payment details at checkout and shows the currency, applicable taxes and total before you confirm. Cancel before the trial ends to avoid the first charge. Otherwise your subscription renews at the selected interval until you cancel.</p>
-<form id="subscription">
-  <label for="price">Choose your plan and billing interval</label>
-  <select id="price" name="price">
-      <option value="pri_01m9g3xd5mhensb0x46fhz8r1p">Starter — monthly</option>
-      <option value="pri_01m9g3zvjr6dzznmktazrrzdyh">Starter — annual</option>
-      <option value="pri_01m9g41kq1we0j2y9j7pfj95qt">Pro — monthly</option>
-      <option value="pri_01m9g44a2gxkcp6w3v0whs4h71">Pro — annual</option>
-      <option value="pri_01m9g46rgg2n0tb3ge1vdc9frz">Advanced — monthly</option>
-      <option value="pri_01m9g49dz3a5e9z25m3yvbf0r1">Advanced — annual</option>
-  </select>
-  <button type="submit" disabled>Start 7-day free trial</button>
-  <p id="checkout-status" role="status">Online checkout is currently unavailable.</p>
-</form>
-<script type="module" src="/src/checkout.js"></script>
-<p><a href="/workspace/?sample=1">Explore a sample estimate</a></p>
-  </main>
-  <footer><nav aria-label="Pricing and policies">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plans and pricing | DuctLedger</title>
+    <meta name="description" content="Compare monthly and annual DuctLedger subscriptions for HVAC takeoff, BOQ pricing and revision review. Try any plan free for 7 days." />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/landing.css" />
+    <link rel="stylesheet" href="/src/pricing.css" />
+    <script type="module" src="/src/checkout.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="DuctLedger home"
+          ><img src="/mark.svg" alt="" />DuctLedger</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="/#workflow">Workspace features</a
+          ><a href="/#tender">Sample tender</a>
+          <a href="/pricing/" aria-current="page">Pricing</a>
+        </nav>
+        <div class="account-links">
+          <a href="/workspace/">Log in</a>
+          <a class="signup-link" href="/workspace/?auth=signup">Sign up</a>
+        </div>
+      </div>
+    </header>
+    <main class="plans">
+      <div class="intro-plans">
+        <h1>Plans and <span>pricing</span></h1>
+        <p>Try DuctLedger free for 7 days. Choose a plan for your HVAC estimates.</p>
+        <div class="billing">
+          <button id="monthly" type="button" aria-pressed="true">Monthly</button>
+          <button id="annual" type="button" aria-pressed="false">Annually <small>Save 2 months</small></button>
+        </div>
+      </div>
+      <div class="market">
+        <label for="market">Show prices for</label>
+        <select id="market">
+          <option value="USD">Global (USD)</option>
+          <option value="GBP">United Kingdom (GBP)</option>
+          <option value="EUR">Ireland (EUR)</option>
+          <option value="AUD">Australia (AUD)</option>
+        </select>
+      </div>
+      <div class="cards">
+        <article data-monthly="pri_01m9g3xd5mhensb0x46fhz8r1p" data-annual="pri_01m9g3zvjr6dzznmktazrrzdyh" data-usd="10" data-gbp="7" data-eur="9" data-aud="15">
+          <canvas width="240" height="180" aria-hidden="true"></canvas>
+          <h2>Starter</h2>
+          <p class="price"><strong>$10</strong> <span>USD / month</span></p>
+          <p class="description">For measuring duct runs and counting fittings on PDF drawings.</p>
+          <button type="button" disabled aria-label="Start Starter 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
+          <h3>Drawing takeoff</h3>
+          <ul>
+            <li>Multi-page PDF drawings</li>
+            <li>Scale calibration by sheet</li>
+            <li>Rectangular and round duct runs</li>
+            <li>Fitting counts and vertical rises</li>
+          </ul>
+        </article>
+        <article data-monthly="pri_01m9g41kq1we0j2y9j7pfj95qt" data-annual="pri_01m9g44a2gxkcp6w3v0whs4h71" data-usd="40" data-gbp="28" data-eur="36" data-aud="60">
+          <canvas width="240" height="180" aria-hidden="true"></canvas>
+          <h2>Pro</h2>
+          <p class="price"><strong>$40</strong> <span>USD / month</span></p>
+          <p class="description">For estimators turning measured quantities into priced tenders.</p>
+          <button type="button" disabled aria-label="Start Pro 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
+          <h3>Rates and quantities</h3>
+          <ul>
+            <li>CSV and Excel rate imports</li>
+            <li>Reusable fitting presets</li>
+            <li>Material waste and labour costs</li>
+            <li>Bills of quantities by BOQ code</li>
+          </ul>
+        </article>
+        <article data-monthly="pri_01m9g46rgg2n0tb3ge1vdc9frz" data-annual="pri_01m9g49dz3a5e9z25m3yvbf0r1" data-usd="120" data-gbp="84" data-eur="108" data-aud="180">
+          <canvas width="240" height="180" aria-hidden="true"></canvas>
+          <h2>Advanced</h2>
+          <p class="price"><strong>$120</strong> <span>USD / month</span></p>
+          <p class="description">For contractors reviewing design changes and pricing variations.</p>
+          <button type="button" disabled aria-label="Start Advanced 7-day free trial">Start 7-day free trial <span aria-hidden="true">↗</span></button>
+          <h3>Revision review</h3>
+          <ul>
+            <li>Approved baseline snapshots</li>
+            <li>Side-by-side drawing comparisons</li>
+            <li>Adjustable revision overlays</li>
+            <li>Cost changes by sheet</li>
+          </ul>
+        </article>
+      </div>
+      <p role="status" id="checkout-status">Loading Paddle checkout…</p>
+      <p class="note">Payment details required. Cancel before the trial ends to avoid the first charge.<br />Paddle confirms your local currency and applicable taxes at checkout.</p>
+      <a class="compare-link" href="#compare">Compare plans ↓</a>
+      <section id="compare">
+        <h2>Compare plans</h2>
+        <table>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Starter</th><th scope="col">Pro</th><th scope="col">Advanced</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Best for</th><td>Takeoffs</td><td>Tenders</td><td>Variations</td></tr>
+            <tr><th scope="row">Typical task</th><td>Trace duct runs</td><td>Apply unit rates</td><td>Compare revisions</td></tr>
+            <tr><th scope="row">Result</th><td>Measured quantities</td><td>Priced BOQ</td><td>Cost difference</td></tr>
+            <tr><th scope="row">Free trial</th><td>7 days</td><td>7 days</td><td>7 days</td></tr>
+            <tr id="rates"><th scope="row">Monthly (USD)</th><td>$10</td><td>$40</td><td>$120</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="faq">
+        <h2>Frequently asked questions</h2>
+        <details><summary>When will I be charged?</summary><p>Enter payment details to start your 7-day trial. If you continue, Paddle charges the full monthly or annual amount when the trial ends. Your plan renews at that interval until you cancel.</p></details>
+        <details><summary>How does annual billing work?</summary><p>You pay once for 12 months at the cost of 10 monthly payments. The annual price shown is the full year’s subscription.</p></details>
+        <details><summary>Can I try a drawing before signing up?</summary><p>Open the <a href="/workspace/?sample=1">sample tender</a> to explore a drawing, its measurements and priced quantities.</p></details>
+        <details><summary>Where are my projects saved?</summary><p>Your browser stores project files on this device. Export a backup before switching devices or clearing site data.</p></details>
+        <details><summary>How do I cancel or request a refund?</summary><p>Use the subscription management link in your Paddle email to cancel. To request a refund, email <a href="mailto:ductledger@gmail.com">ductledger@gmail.com</a> within one calendar month of the charge with your transaction number and a valid reason. Read our <a href="/refund/">refund policy</a>.</p></details>
+      </section>
+      <section class="sample">
+        <div><h2>Explore a sample tender</h2>
+          <p>Follow a duct run from the drawing to the bill of quantities.</p>
+          <a class="primary" href="/workspace/?sample=1">Open sample project ↗</a>
+        </div>
+        <img src="/landing/takeoff-workspace.webp" alt="Sample duct measurements in DuctLedger" loading="lazy" />
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="/"><img src="/mark.svg" alt="" />DuctLedger</a>
+      <p>Projects are saved in your browser on this device.</p>
+      <nav class="policy-links" aria-label="Pricing and policies">
           <a href="/pricing/">Pricing</a>
           <a href="/terms/">Terms of Service</a>
           <a href="/privacy/">Privacy Policy</a>
           <a href="/refund/">Refund Policy</a>
-  </nav></footer>
-</body>
+      </nav>
+      <a href="/workspace/">Open workspace ↗</a>
+    </footer>
+  </body>
 </html>
