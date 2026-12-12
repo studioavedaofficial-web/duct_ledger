@@ -1,7 +1,7 @@
 const form = document.querySelector("#subscription");
 const status = document.querySelector("#checkout-status");
 const button = form.querySelector("button");
-const token = import.meta.env.VITE_PADDLE_CLIENT_TOKEN;
+const token = import.meta.env.VITE_PADDLE_CLIENT_TOKEN || "live_aa7dbb01b9791cc3c02e6c9ca84";
 
 if (token?.startsWith("live_")) {
   const script = document.createElement("script");
