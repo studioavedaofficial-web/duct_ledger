@@ -276,9 +276,26 @@ h1 span {
   max-height: 64vh;
   object-fit: contain;
   filter: drop-shadow(0 20px 28px #0008);
-  transform: perspective(900px) rotateY(var(--turn, 0deg))
-    rotateX(var(--tilt, 0deg));
-  transition: transform 0.2s ease-out;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .assembly img {
+    animation: elbow-float 9s ease-in-out 0.8s infinite;
+  }
+  .assembly:has(.inspect:focus-visible) img,
+  .hero:has(.model-dialog[open]) .assembly img {
+    animation-play-state: paused;
+  }
+}
+@keyframes elbow-float {
+  0%, 50%, 100% {
+    transform: perspective(1000px) translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg);
+  }
+  25% {
+    transform: perspective(1000px) translate3d(2%, -2.5%, 0) rotateX(4deg) rotateY(-6deg);
+  }
+  75% {
+    transform: perspective(1000px) translate3d(-2%, -2.5%, 0) rotateX(-4deg) rotateY(6deg);
+  }
 }
 .assembly figcaption {
   display: inline-flex;
